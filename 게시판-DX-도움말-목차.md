@@ -2,7 +2,7 @@
 
  * 모듈 (준비중...)
  * 레이아웃 (준비중...)
- * 스킨 (준비중...)
+ * [스킨](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EB%AA%A8%EB%93%88-%EC%8A%A4%ED%82%A8)
  * 목록 (준비중...)
  * Function (준비중...)
  * 옵션 (준비중...)
