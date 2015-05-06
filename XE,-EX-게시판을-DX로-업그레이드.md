@@ -3,7 +3,7 @@
 1. [chmodule_xe2dx_03](https://www.xpressengine.com/?module=file&act=procFileDownload&file_srl=22995302&sid=4d19d9708425f6984c059d6ae5980ece&module_srl=19778968) 파일을 다운받습니다.
 2. modules/chmodule/ 이 곳에 압축을 풉니다.
 3. 모듈 목록 > 모듈 바꾸기에 들어갑니다.
-4. 옮기려는 기본 XE 게시판을 선택후 게시판 옮기기를 누릅니다.
+4. 옮기려는 기본 XE 게시판을 선택후 게시판 옮기기를 누릅니다. (상호변환 가능)
 
 **EX 구형 게시판을 DX로 업그레이 하는방법**
 
