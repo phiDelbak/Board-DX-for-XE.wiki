@@ -16,7 +16,9 @@
 ## 스킨 정보
 
  * 모양 (준비중...)
- * 표시 (준비중...)
+ * 표시
+  1. [목록 헤더](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EC%8A%A4%ED%82%A8-%ED%91%9C%EC%8B%9C)
+  2. [총 문서 수](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EC%8A%A4%ED%82%A8-%ED%91%9C%EC%8B%9C)
  * 입력기 (준비중...)
  * 썸네일 (준비중...)
  * 에드온 (준비중...)
