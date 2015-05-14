@@ -25,7 +25,7 @@
  * 입력기
   1. [태그](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EC%8A%A4%ED%82%A8-%EC%9E%85%EB%A0%A5%EA%B8%B0)
   2. [링크 첨부](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EC%8A%A4%ED%82%A8-%EC%9E%85%EB%A0%A5%EA%B8%B0)
-  3. [간편 글쓰기](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EC%8A%A4%ED%82%A8-%EC%9E%85%EB%A0%A5%EA%B8%B0)
+  3. [간단 글쓰기](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EC%8A%A4%ED%82%A8-%EC%9E%85%EB%A0%A5%EA%B8%B0)
  * [썸네일](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EC%8A%A4%ED%82%A8-%EC%8D%B8%EB%84%A4%EC%9D%BC)
  * 에드온 (도움말 작성중...)
  * 내용 (도움말 작성중...)
