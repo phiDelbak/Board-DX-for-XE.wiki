@@ -23,7 +23,7 @@
   1. [목록 헤더](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EC%8A%A4%ED%82%A8-%ED%91%9C%EC%8B%9C)
   2. [총 문서 수](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EC%8A%A4%ED%82%A8-%ED%91%9C%EC%8B%9C)
  * 입력기 (도움말 작성중...)
- * 썸네일 (도움말 작성중...)
+ * [썸네일](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EC%8A%A4%ED%82%A8-%EC%8D%B8%EB%84%A4%EC%9D%BC)
  * 에드온 (도움말 작성중...)
  * 내용 (도움말 작성중...)
  * 설명 (도움말 작성중...)
