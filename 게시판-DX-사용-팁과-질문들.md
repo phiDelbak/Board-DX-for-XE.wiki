@@ -1,6 +1,6 @@
 ###사용자 CSS를 사용한 색상 변경법
 > 스킨, 모바일 정보의 사용자 CSS를 사용하시면 색상, 크기, 글꼴등을 쉽게 변경하실 수 있습니다.
- * 사용예
+ * 사용 예제들...
   1. 핫트랙 바 색상 변경
     * #siBody a.scHotTrack:hover {border-color: #fcc !important}
   2. 해더 색상 변경
