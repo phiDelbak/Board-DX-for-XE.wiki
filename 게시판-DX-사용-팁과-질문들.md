@@ -6,6 +6,7 @@
   2. 해더 색상 변경
     * #siHrm .scFrm,#siLst thead tr div {border-color: #fcc; background-color: #fc0}
   3. 모바일 해더 색상 변경
+    * .st > h2,.pn,.sh,.bd{background: #fff !important} .st > h2 a{color:#000}
 
 
 ###분류를 추가했지만 분류 표시가 안되요.
