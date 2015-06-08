@@ -4,7 +4,7 @@
   1. 핫트랙 바 색상 변경
     * #siBody a.scHotTrack:hover {border-color: #fcc !important}
   2. 해더 색상 변경
-    * #siHrm .scFrm,#siLst thead tr div {border-color: #fcc; background-color: #fc0}
+    * #siHrm .scFrm,#siLst thead tr div {background-color: #fc0}
   3. 모바일 해더 색상 변경
     * .st > h2,.pn,.sh,.bd{background: #fff !important} .st > h2 a{color:#000}
 
