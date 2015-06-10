@@ -10,8 +10,9 @@
   3. [제한/채택](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EB%AA%A8%EB%93%88-%EA%B8%B0%EB%8A%A5#%ED%8F%AC%EC%9D%B8%ED%8A%B8-%EC%A0%9C%ED%95%9C-%EB%B3%B4%EA%B8%B0)
   4. [사용자 지정 상태](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EB%AA%A8%EB%93%88-%EA%B8%B0%EB%8A%A5#%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A7%80%EC%A0%95-%EC%83%81%ED%83%9C)
  * 옵션
-  1. [히스토리](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EB%AA%A8%EB%93%88-%EC%98%B5%EC%85%98#%ED%9E%88%EC%8A%A4%ED%86%A0%EB%A6%AC)
-  2. [상담 기능](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EB%AA%A8%EB%93%88-%EC%98%B5%EC%85%98#%EC%83%81%EB%8B%B4-%EA%B8%B0%EB%8A%A5)
+  1. [첫 페이지](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EB%AA%A8%EB%93%88-%EC%98%B5%EC%85%98#%ED%9E%88%EC%8A%A4%ED%86%A0%EB%A6%AC)
+  2. [히스토리](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EB%AA%A8%EB%93%88-%EC%98%B5%EC%85%98#%ED%9E%88%EC%8A%A4%ED%86%A0%EB%A6%AC)
+  3. [상담 기능](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EB%AA%A8%EB%93%88-%EC%98%B5%EC%85%98#%EC%83%81%EB%8B%B4-%EA%B8%B0%EB%8A%A5)
  * 기타 (도움말 작성중...)
  * 관리 (도움말 작성중...)
 
