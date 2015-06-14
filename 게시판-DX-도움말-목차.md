@@ -3,7 +3,8 @@
  * 모듈 (도움말 작성중...)
  * 레이아웃 (도움말 작성중...)
  * [스킨](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EB%AA%A8%EB%93%88-%EC%8A%A4%ED%82%A8#%EA%B8%B0%EB%B3%B8-%EC%8A%A4%ED%82%A8%EC%9D%80-3%EA%B0%80%EC%A7%80-%EC%8A%A4%ED%83%80%EC%9D%BC%EC%9D%84-%EC%A7%80%EC%9B%90%ED%95%A9%EB%8B%88%EB%8B%A4)
- * 목록 (도움말 작성중...)
+ * 목록
+  1. [베스트](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EB%AA%A8%EB%93%88-%EB%AA%A9%EB%A1%9D#%EB%B2%A0%EC%8A%A4%ED%8A%B8)
  * 기능
   1. [블라인드](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EB%AA%A8%EB%93%88-%EA%B8%B0%EB%8A%A5#%EB%B8%94%EB%9D%BC%EC%9D%B8%EB%93%9C)
   2. [잠금](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EB%AA%A8%EB%93%88-%EA%B8%B0%EB%8A%A5#%EC%9E%A0%EA%B7%BC)
