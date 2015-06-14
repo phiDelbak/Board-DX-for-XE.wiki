@@ -22,6 +22,8 @@
   1. [모달창](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EC%8A%A4%ED%82%A8-%EB%AA%A8%EC%96%91#%EB%AA%A8%EB%8B%AC%EC%B0%BD)
   2. [핫 트랙](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EC%8A%A4%ED%82%A8-%EB%AA%A8%EC%96%91#%ED%95%AB%ED%8A%B8%EB%9E%99)
   3. [분류 모양](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EC%8A%A4%ED%82%A8-%EB%AA%A8%EC%96%91#%EB%B6%84%EB%A5%98-%EB%AA%A8%EC%96%91)
+  3. [별점 모양](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EC%8A%A4%ED%82%A8-%EB%AA%A8%EC%96%91#%EB%B3%84%EC%A0%90-%EB%AA%A8%EC%96%91)
+
  * 표시
   1. [목록 헤더](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EC%8A%A4%ED%82%A8-%ED%91%9C%EC%8B%9C#%EB%AA%A9%EB%A1%9D-%ED%97%A4%EB%8D%94)
   2. [총 문서 수](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EC%8A%A4%ED%82%A8-%ED%91%9C%EC%8B%9C#%EC%B4%9D-%EB%AC%B8%EC%84%9C-%EC%88%98)
