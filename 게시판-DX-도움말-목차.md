@@ -28,6 +28,7 @@
  * 표시
   1. [목록 헤더](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EC%8A%A4%ED%82%A8-%ED%91%9C%EC%8B%9C#%EB%AA%A9%EB%A1%9D-%ED%97%A4%EB%8D%94)
   2. [총 문서 수](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EC%8A%A4%ED%82%A8-%ED%91%9C%EC%8B%9C#%EC%B4%9D-%EB%AC%B8%EC%84%9C-%EC%88%98)
+  3. [추천인 표시](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EC%8A%A4%ED%82%A8-%ED%91%9C%EC%8B%9C#%EC%B6%94%EC%B2%9C%EC%9D%B8)
  * 입력기
   1. [태그](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EC%8A%A4%ED%82%A8-%EC%9E%85%EB%A0%A5%EA%B8%B0#%ED%83%9C%EA%B7%B8)
   2. [링크 첨부](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EC%8A%A4%ED%82%A8-%EC%9E%85%EB%A0%A5%EA%B8%B0#%EB%A7%81%ED%81%AC-%EC%B2%A8%EB%B6%80)
