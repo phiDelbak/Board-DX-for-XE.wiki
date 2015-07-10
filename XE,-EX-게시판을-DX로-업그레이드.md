@@ -12,7 +12,7 @@
 3. 관리자 첫 페이지의 [**모듈 업데이트**]가 보인다면 그것도 같이 해주세요.
 
 
-**EX 구형 게시판을 DX로 업그레이 하는방법**
+**구형 EX 게시판을 DX로 업그레이 하는방법**
 >
 1. [chmodule_ex2dx_031](https://www.xpressengine.com/?module=file&act=procFileDownload&file_srl=22995303&sid=63ff9e0f0a44c1b95aef2a25a148a72c&module_srl=19778968) 파일을 다운받습니다.
 2. modules/chmodule/ 이 곳에 압축을 풉니다.
