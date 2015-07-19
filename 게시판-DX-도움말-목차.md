@@ -8,7 +8,7 @@
  * 기능
   1. [블라인드](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EB%AA%A8%EB%93%88-%EA%B8%B0%EB%8A%A5#%EB%B8%94%EB%9D%BC%EC%9D%B8%EB%93%9C)
   2. [잠금](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EB%AA%A8%EB%93%88-%EA%B8%B0%EB%8A%A5#%EC%9E%A0%EA%B7%BC)
-  3. [제한/채택](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EB%AA%A8%EB%93%88-%EA%B8%B0%EB%8A%A5#%ED%8F%AC%EC%9D%B8%ED%8A%B8-%EC%A0%9C%ED%95%9C-%EB%B3%B4%EA%B8%B0)
+  3. [제한/채택](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EB%AA%A8%EB%93%88-%EA%B8%B0%EB%8A%A5#%ED%8F%AC%EC%9D%B8%ED%8A%B8-%EC%B1%84%ED%83%9D)
   4. [사용자 지정 상태](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EB%AA%A8%EB%93%88-%EA%B8%B0%EB%8A%A5#%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A7%80%EC%A0%95-%EC%83%81%ED%83%9C)
  * 옵션
   1. [첫 페이지](https://github.com/phiDelbak/Board-DX-for-XE/wiki/%EB%AA%A8%EB%93%88-%EC%98%B5%EC%85%98#%EC%B2%AB-%ED%8E%98%EC%9D%B4%EC%A7%80)
